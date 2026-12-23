@@ -69,5 +69,5 @@ config interface 'eip0'
 
 ## Contributors
 
-- Antigravity (Google DeepMind) — Initial package scaffolding (`etherip-netifd`, `luci-proto-etherip`, `README.md`)
+- [Antigravity (Google DeepMind)](https://github.com/google-antigravity) — Initial package scaffolding (`etherip-netifd`, `luci-proto-etherip`, `README.md`)
 
