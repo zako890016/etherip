@@ -66,3 +66,8 @@ config interface 'eip0'
 	option tap 'tap0'
 	option mtu '1500'
 ```
+
+## Contributors
+
+- Antigravity (Google DeepMind) — Initial package scaffolding (`etherip-netifd`, `luci-proto-etherip`, `README.md`)
+
