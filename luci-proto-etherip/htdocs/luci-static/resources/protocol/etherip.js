@@ -44,9 +44,9 @@ return network.registerProtocol('etherip', {
 		o.default = 'ipv4';
 		o.rmempty = false;
 
-		o = s.taboption('general', form.Value, 'dst', _('Destination IP address'),
-			_('Remote endpoint IP address (dst &lt;ip addr&gt;).'));
-		o.datatype = 'ipaddr';
+		o = s.taboption('general', form.Value, 'dst', _('宛先のIPアドレスかホスト名'),
+			_('Remote endpoint IP address or hostname (dst &lt;ip addr|hostname&gt;).'));
+		o.datatype = 'host';
 		o.rmempty = false;
 
 		o = s.taboption('general', form.Value, 'src', _('Source IP address'),

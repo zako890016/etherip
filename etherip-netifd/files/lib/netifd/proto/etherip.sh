@@ -55,7 +55,7 @@ proto_etherip_setup() {
 		return 1
 	fi
 
-	# Build: etherip [--mtu <mtu>] { ipv4 | ipv6 } dst <ip addr> src <ip addr> tap <tap if name>
+	# Build: etherip [--mtu <mtu>] { ipv4 | ipv6 } dst <ip addr|hostname> src <ip addr> tap <tap if name>
 	if [ -n "$mtu" ]; then
 		proto_run_command "$config" "$etherip_bin" \
 			--mtu "$mtu" \

@@ -5,13 +5,13 @@ OpenWrt の LuCI（「インターフェースを新規作成...」→「プロ�
 ## 対応コマンド
 
 ```sh
-etherip [OPTIONS] { ipv4 | ipv6 } dst <ip addr> src <ip addr> tap <tap if name>
+etherip [OPTIONS] { ipv4 | ipv6 } dst <ip addr|hostname> src <ip addr> tap <tap if name>
 ```
 
 | LuCI / UCI オプション | コマンド引数 | 必須 | デフォルト |
 | --- | --- | --- | --- |
 | `ipversion` | `ipv4` / `ipv6` | はい | `ipv4` |
-| `dst` | `dst <ip addr>` | はい | - |
+| `dst` | `dst <ip addr\|hostname>` | はい | - |
 | `src` | `src <ip addr>` | はい | - |
 | `tap` | `tap <tap if name>` | いいえ | `etherip-<interface>` |
 | `mtu` | `--mtu <mtu>`（先頭に付与） | いいえ | 未指定（`etherip` 側の既定 1500） |
